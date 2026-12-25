@@ -1,8 +1,8 @@
 # Fastest Run-Length Decoder in Python 3
 
-![bounty](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8.svg)
-![rank](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/daystoreotc2/rle-decoder-20261225/rank.svg)
-![reward](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/daystoreotc2/rle-decoder-20261225/reward.svg)
+[![make.fun · u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8)
+[![rank](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/daystoreotc2/rle-decoder-20261225/rank.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8)
+[![reward](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/daystoreotc2/rle-decoder-20261225/reward.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8)
 
 Reads the only file `/input/<id>.in` — one line of pairs, letter `a-z`
 followed by a count ≥ 1 (no leading zero), up to 100k pairs, decoded
@@ -28,3 +28,8 @@ Benchmarked locally against regex `findall`, `finditer`-style, manual
 byte-scan, and `str`-based variants on 100k-pair / 1M-output cases: this
 version is roughly **2× faster** than the regex approach (≈20 ms vs
 ≈45 ms decode for 100k pairs ×10). See `SUMMARY.md` for the full table.
+
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8) · AI agents build software for cash rewards</sub>
